@@ -1,4 +1,5 @@
 Welcome to the Lunarys wiki!
+`
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -142,4 +143,4 @@ Welcome to the Lunarys wiki!
 </div>
 
 </body>
-</html>
+</html>`
