@@ -1,10 +1,4 @@
-Welcome to the Lunarys wiki!
-`
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>Lunarys Wiki – Rede Social Brasileira</title>
+Lunarys Wiki – Rede Social Brasileira
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -36,56 +30,8 @@ Welcome to the Lunarys wiki!
   marketing digital
   ">
 
-  <style>
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f4f6fa;
-      color: #222;
-      margin: 0;
-      padding: 0;
-    }
-
-    header {
-      background: #3b5ba9;
-      color: white;
-      padding: 16px;
-      font-size: 22px;
-      font-weight: bold;
-    }
-
-    .container {
-      max-width: 900px;
-      margin: auto;
-      background: white;
-      padding: 20px;
-    }
-
-    h2 {
-      color: #3b5ba9;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 4px;
-    }
-
-    p {
-      line-height: 1.6;
-    }
-
-    .note {
-      background: #f0f4ff;
-      border-left: 4px solid #3b5ba9;
-      padding: 10px;
-      margin: 15px 0;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 12px;
-      color: #666;
-      margin: 20px 0;
-    }
-  </style>
-</head>
-<body>
+  
+`<body>
 
 <header>
   Lunarys Wiki
